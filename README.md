@@ -156,14 +156,13 @@ Any element with `data-copy-email` copies `clevejohnclayton.2101@gmail.com` to c
 
 | Project | Stack | Status |
 |---|---|---|
-| Gvelte | SvelteKit, Go, Bash | Live |
-| Bidstream | Next.js, Supabase, LiveKit, Stitch.io | Live |
-| Signal | React, Supabase, Advertising APIs | Live |
-| Supa Tail | Next.js, Supabase, Better Auth, Framer Motion, Resend | Live |
-| EES | React, Supabase, Resend | Live |
-| Unilever WhatsApp Chatbot | SvelteKit, Supabase, Meta API | Live |
-| Metaship | Vue.js, Express, MariaDB, AWS | Live |
-| The Match Exchange | AngularJS, Firebase, AWS | Live |
-| Stock POS App | Python | Local |
+| Gvelte | SvelteKit, Go, Bash |
+| Bidstream | Next.js, Supabase, LiveKit, Stitch.io |
+| Signal | React, Supabase, Advertising APIs |
+| EES | React, Supabase, Resend |
+| Unilever WhatsApp Chatbot | SvelteKit, Supabase, Meta API |
+| Metaship | Vue.js, Express, MariaDB, AWS |
+| The Match Exchange | AngularJS, Firebase, AWS |
+| Stock POS App | Python |
 
 ---
